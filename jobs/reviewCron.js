@@ -1,8 +1,8 @@
 /**
  * jobs/reviewCron.js
  *
- * Scheduled cron job that runs every 5 minutes to process reviews
- * for all active outlets.
+ * Scheduled cron job that runs at 10:00, 15:00, and 21:00 to process
+ * reviews for all active outlets.
  *
  * Safety guarantees:
  *  - Lock prevents overlapping runs (if one run takes > 5 min)

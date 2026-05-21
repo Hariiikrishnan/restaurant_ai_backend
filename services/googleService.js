@@ -74,18 +74,18 @@ async function fetchReviews(outlet) {
   const locationName = `locations/${outlet.googleLocationId}`;
 
   do {
-    const response = await withRetry(
+    const response = await handleQuotaErrors(
       async () => {
         const res = await mybusiness.locations.reviews.list({
           parent: locationName,
           pageSize: 50,
           pageToken: nextPageToken,
-          // Order by newest first so we can stop early once we hit known reviews
           orderBy: 'updateTime desc',
         });
         return res.data;
       },
-      { retries: 3, label: `GoogleService.fetchReviews(${outlet.id})` }
+      3,
+      5000
     );
 
     const reviews = response.reviews || [];
@@ -131,7 +131,7 @@ async function postReply(outlet, reviewResourceName, replyText) {
     auth,
   });
 
-  await withRetry(
+  await handleQuotaErrors(
     async () => {
       await mybusiness.locations.reviews.updateReply({
         name: reviewResourceName,
@@ -140,7 +140,8 @@ async function postReply(outlet, reviewResourceName, replyText) {
         },
       });
     },
-    { retries: 3, label: `GoogleService.postReply(${reviewResourceName})` }
+    3,
+    5000
   );
 
   logger.info('[GoogleService] Reply posted successfully', {
@@ -149,7 +150,46 @@ async function postReply(outlet, reviewResourceName, replyText) {
   });
 }
 
+let quotaExceeded = false;
+
+// Utility function to handle rate limiting and quota errors
+async function handleQuotaErrors(apiCall, retries = 3, backoff = 5000) {
+  if (quotaExceeded) {
+    throw new Error('API processing suspended due to previous quota limit hit. Please wait for cooldown.');
+  }
+
+  for (let attempt = 1; attempt <= retries; attempt++) {
+    try {
+      return await apiCall();
+    } catch (err) {
+      const isQuotaError =
+        err?.code === 429 ||
+        err?.response?.status === 429 ||
+        /quota\s+exceeded/i.test(err?.message || '');
+
+      if (isQuotaError) {
+        quotaExceeded = true; // Stop all further calls during this run
+        
+        // Mark a cooldown (e.g. 15 minutes) before allowing retries again
+        setTimeout(() => { quotaExceeded = false; }, 15 * 60 * 1000);
+
+        logger.error('[GoogleService] Critical: Quota exceeded. Suspending all API calls.', {
+          error: err.message,
+        });
+        
+        throw err; // Re-throw to caller to handle abortion
+      } else {
+        throw err; // Non-quota errors handled by standard retry logic elsewhere if needed
+      }
+    }
+  }
+
+  throw new Error('Max retries reached for API call');
+}
+
 module.exports = {
   fetchReviews,
   postReply,
+  handleQuotaErrors,
+  resetQuotaFlag: () => { quotaExceeded = false; }
 };

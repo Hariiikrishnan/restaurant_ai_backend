@@ -1,0 +1,533 @@
+2026-05-12T08:39:16.228Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "*/5 * * * *" {}
+2026-05-12T08:39:16.239Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T08:39:16.242Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T08:40:00.528Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T08:40:00.936Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-12T08:40:02.776Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-12T08:40:02.778Z [INFO]: [ReviewService] Processing outlet {"outletId":"2tPkl5KxwrrQ78C3a45W","name":"Test Restaurant"}
+2026-05-12T08:40:02.911Z [INFO]: [ReviewService] New reviews to process {"outletId":"2tPkl5KxwrrQ78C3a45W","fetched":1,"new":0}
+2026-05-12T08:40:02.912Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":1,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":2384}
+2026-05-12T08:45:00.757Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T08:45:01.730Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-12T08:45:01.731Z [INFO]: [ReviewService] Processing outlet {"outletId":"2tPkl5KxwrrQ78C3a45W","name":"Test Restaurant"}
+2026-05-12T08:45:01.854Z [INFO]: [ReviewService] New reviews to process {"outletId":"2tPkl5KxwrrQ78C3a45W","fetched":1,"new":0}
+2026-05-12T08:45:01.855Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":1,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":1098}
+2026-05-12T08:50:00.076Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T08:50:00.944Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-12T08:50:00.944Z [INFO]: [ReviewService] Processing outlet {"outletId":"2tPkl5KxwrrQ78C3a45W","name":"Test Restaurant"}
+2026-05-12T08:50:01.068Z [INFO]: [ReviewService] New reviews to process {"outletId":"2tPkl5KxwrrQ78C3a45W","fetched":1,"new":0}
+2026-05-12T08:50:01.069Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":1,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":993}
+2026-05-12T09:00:00.636Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T09:00:01.335Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-12T09:00:01.336Z [INFO]: [ReviewService] Processing outlet {"outletId":"2tPkl5KxwrrQ78C3a45W","name":"Test Restaurant"}
+2026-05-12T09:00:01.468Z [INFO]: [ReviewService] New reviews to process {"outletId":"2tPkl5KxwrrQ78C3a45W","fetched":1,"new":0}
+2026-05-12T09:00:01.468Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":1,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":832}
+2026-05-12T09:55:00.674Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T09:58:44.020Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T09:58:44.021Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T10:00:00.811Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T10:03:43.559Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T10:03:43.559Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T10:05:00.947Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T10:08:44.072Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T10:08:44.073Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T10:10:00.111Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T10:13:47.443Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T10:13:47.443Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T10:15:00.272Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T10:18:48.015Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T10:18:48.016Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T10:20:00.329Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T10:23:39.648Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T10:23:39.649Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T10:25:00.092Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T11:30:00.445Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T11:30:34.929Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: Name resolution failed for target dns:firestore.googleapis.com:443"}
+2026-05-12T11:30:34.929Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T11:30:43.362Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-12T11:30:43.363Z [INFO]: [ReviewService] Processing outlet {"outletId":"2tPkl5KxwrrQ78C3a45W","name":"Test Restaurant"}
+2026-05-12T11:30:43.516Z [INFO]: [ReviewService] New reviews to process {"outletId":"2tPkl5KxwrrQ78C3a45W","fetched":1,"new":0}
+2026-05-12T11:30:43.516Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":1,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":43071}
+2026-05-12T11:35:00.326Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T11:35:01.096Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-12T11:35:01.097Z [INFO]: [ReviewService] Processing outlet {"outletId":"2tPkl5KxwrrQ78C3a45W","name":"Test Restaurant"}
+2026-05-12T11:35:01.234Z [INFO]: [ReviewService] New reviews to process {"outletId":"2tPkl5KxwrrQ78C3a45W","fetched":1,"new":0}
+2026-05-12T11:35:01.234Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":1,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":909}
+2026-05-12T11:35:51.379Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-12T11:54:49.135Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "*/5 * * * *" {}
+2026-05-12T11:54:49.145Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T11:54:49.149Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T11:55:00.246Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T11:55:00.586Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-12T11:55:02.211Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T11:55:02.212Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:00:00.710Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:00:02.386Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:00:02.387Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:05:00.747Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:05:01.676Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:05:01.678Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:10:00.908Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:10:01.917Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:10:01.921Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:15:00.076Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:15:00.852Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:15:00.852Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:20:00.088Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:20:01.168Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:20:01.169Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:25:00.217Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:25:01.308Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:25:01.309Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:30:00.126Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:30:01.242Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:30:01.244Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:40:00.271Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:40:01.030Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:40:01.032Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:45:00.105Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:45:01.358Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:45:01.359Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:50:00.263Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:50:01.291Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:50:01.292Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T12:55:00.259Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T12:55:01.072Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T12:55:01.072Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T13:00:00.117Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T13:00:00.970Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T13:00:00.972Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T13:05:00.069Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T13:05:00.803Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T13:05:00.804Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T13:10:00.016Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T13:10:00.843Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T13:10:00.844Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T13:15:00.275Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T13:15:01.262Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T13:15:01.263Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T13:20:00.214Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T13:20:01.013Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T13:20:01.013Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T13:23:00.866Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-12T14:48:25.118Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "*/5 * * * *" {}
+2026-05-12T14:48:25.139Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T14:48:25.142Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T14:50:00.984Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T14:50:01.584Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-12T14:50:04.367Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T14:50:04.369Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T14:55:00.411Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T14:55:01.497Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T14:55:01.499Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:00:00.612Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:00:01.475Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:00:01.476Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:05:00.628Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:05:02.251Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:05:02.252Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:05:11.382Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:12.793Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:31.881Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:38.095Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:41.148Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:43.640Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:52.223Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:05:53.352Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"5 NOT_FOUND: "}
+2026-05-12T15:10:00.593Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:10:01.413Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:10:01.414Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:15:00.307Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:15:01.136Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:15:01.140Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:20:00.399Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:20:01.568Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:20:01.569Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:25:00.301Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:25:01.277Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:25:01.278Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:30:00.231Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:30:01.184Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:30:01.186Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:35:00.773Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:35:01.514Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:35:01.515Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:40:00.979Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:40:01.605Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:40:01.606Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:45:00.381Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:45:01.301Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:45:01.302Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:50:00.546Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:50:01.546Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:50:01.547Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T15:55:00.391Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T15:55:01.172Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T15:55:01.173Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T16:00:00.454Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T16:00:01.432Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T16:00:01.433Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T16:00:32.374Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-12T17:01:42.525Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "*/5 * * * *" {}
+2026-05-12T17:01:42.535Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T17:01:42.538Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T17:05:00.660Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:05:01.635Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-12T17:05:03.963Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:05:03.968Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:10:00.744Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:10:02.165Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:10:02.167Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:20:00.522Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:20:01.520Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:20:01.520Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:25:00.015Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:25:01.340Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:25:01.340Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:30:00.777Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:30:06.067Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:30:06.068Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:35:00.607Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:35:07.226Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:35:07.226Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:40:00.659Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:41:48.456Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:41:48.457Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:45:00.521Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:45:01.247Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:45:01.248Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:50:00.067Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:50:00.990Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:50:00.991Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T17:55:00.780Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T17:55:01.892Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T17:55:01.892Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:00:00.730Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:00:02.517Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:00:02.518Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:05:00.089Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:05:01.159Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:05:01.160Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:10:00.669Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:10:01.852Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:10:01.852Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:15:00.512Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:15:07.902Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:15:07.904Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:20:00.498Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:20:01.731Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:20:01.732Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:25:00.822Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:25:08.499Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:25:08.500Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:30:00.841Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:35:00.806Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:40:00.805Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:43:42.762Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:43:42.763Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:43:44.910Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:43:44.914Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:45:00.930Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:45:01.334Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:45:01.335Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:50:00.774Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:50:01.878Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:50:01.878Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T18:55:00.874Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T18:55:01.889Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T18:55:01.890Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:00:00.954Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:00:01.984Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T19:00:01.985Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:05:00.924Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:05:02.745Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T19:05:02.745Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:10:00.967Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:10:06.856Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T19:10:06.858Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:15:00.073Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:15:01.577Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T19:15:01.578Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:20:00.993Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:20:07.066Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"5 NOT_FOUND: "}
+2026-05-12T19:20:07.066Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:23:10.506Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"7 PERMISSION_DENIED: Permission denied on resource project gmb-ai-review-a40f3."}
+2026-05-12T19:23:11.781Z [ERROR]: [GoogleAuth] Failed to fetch status {"error":"7 PERMISSION_DENIED: Permission denied on resource project gmb-ai-review-a40f3."}
+2026-05-12T19:25:00.041Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:25:00.201Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"7 PERMISSION_DENIED: Permission denied on resource project gmb-ai-review-a40f3."}
+2026-05-12T19:25:00.202Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:30:00.399Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:30:01.222Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"7 PERMISSION_DENIED: Permission denied on resource project gmb-ai-review-a40f3."}
+2026-05-12T19:30:01.223Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:31:32.633Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-12T19:31:41.558Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "*/5 * * * *" {}
+2026-05-12T19:31:41.569Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T19:31:41.571Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T19:32:19.642Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-12T19:35:00.522Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:39:04.853Z [ERROR]: [Lock] Failed to acquire distributed lock {"key":"reviewCron","error":"14 UNAVAILABLE: No connection established. Last error: Error: connect EHOSTUNREACH 2404:6800:4007:805::200a:443. Resolution note: "}
+2026-05-12T19:39:04.854Z [WARN]: [ReviewAutomationJob] Previous run still active — skipping this tick {}
+2026-05-12T19:40:00.516Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:40:20.078Z [INFO]: [ReviewAutomationJob] No active outlets found — nothing to do {}
+2026-05-12T19:45:00.488Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:45:01.222Z [INFO]: [ReviewAutomationJob] No active outlets found — nothing to do {}
+2026-05-12T19:50:00.418Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:50:01.342Z [INFO]: [ReviewAutomationJob] No active outlets found — nothing to do {}
+2026-05-12T19:55:00.386Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T19:55:05.881Z [INFO]: [ReviewAutomationJob] No active outlets found — nothing to do {}
+2026-05-12T20:00:00.990Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T20:00:01.932Z [INFO]: [ReviewAutomationJob] No active outlets found — nothing to do {}
+2026-05-12T20:05:00.885Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-12T20:05:01.735Z [INFO]: [ReviewAutomationJob] No active outlets found — nothing to do {}
+2026-05-12T20:06:24.581Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:06:24.597Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:06:24.601Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T20:06:35.564Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:06:35.570Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:06:35.572Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T20:06:45.505Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:06:45.512Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:06:45.514Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T20:06:54.680Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:06:54.693Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:06:54.696Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T20:07:03.653Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:07:03.658Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:07:03.660Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T20:07:13.139Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:07:13.148Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:07:13.152Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-12T20:07:23.811Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-12T20:07:23.819Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-12T20:07:23.821Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T07:36:40.868Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T07:36:40.879Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T07:36:40.881Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T07:37:24.150Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T07:37:24.160Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T07:37:24.163Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T07:47:57.118Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T08:21:03.208Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-13T08:21:14.362Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T08:21:14.372Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T08:21:14.375Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T08:24:18.799Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T08:24:21.871Z [ERROR]: [GoogleSync] Failed to sync business data {"error":"No access, refresh token, API key or refresh handler callback is set."}
+2026-05-13T08:34:57.960Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T08:34:57.970Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T08:34:57.972Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T08:35:32.563Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T08:35:32.573Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T08:35:32.576Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T08:36:45.506Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T08:37:16.653Z [ERROR]: [GoogleSync] Failed to sync business data {"error":"Quota exceeded for quota metric 'Requests' and limit 'Requests per minute' of service 'mybusinessaccountmanagement.googleapis.com' for consumer 'project_number:111717206874'."}
+2026-05-13T09:05:24.274Z [ERROR]: [GoogleSync] Failed to sync business data {"error":"Quota exceeded for quota metric 'Requests' and limit 'Requests per minute' of service 'mybusinessaccountmanagement.googleapis.com' for consumer 'project_number:111717206874'."}
+2026-05-13T13:59:26.649Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T13:59:26.662Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T13:59:26.665Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:02:11.782Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:02:17.350Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:02:17.675Z [ERROR]: [Process] Unhandled Promise Rejection {"reason":"5 NOT_FOUND: No document to update: projects/gmb-onerepute/databases/(default)/documents/reviews/test-doc-id","stack":"Error: 5 NOT_FOUND: No document to update: projects/gmb-onerepute/databases/(default)/documents/reviews/test-doc-id\n    at callErrorFromStatus (D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\call.js:32:19)\n    at Object.onReceiveStatus (D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\client.js:193:76)\n    at Object.onReceiveStatus (D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\client-interceptors.js:367:141)\n    at Object.onReceiveStatus (D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\client-interceptors.js:327:181)\n    at D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\resolving-call.js:135:78\n    at process.processTicksAndRejections (node:internal/process/task_queues:85:11)\nfor call at\n    at ServiceClientImpl.makeUnaryRequest (D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\client.js:161:32)\n    at ServiceClientImpl.<anonymous> (D:\\Restaurant AI Review\\backend\\node_modules\\@grpc\\grpc-js\\build\\src\\make-client.js:105:19)\n    at D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\v1\\firestore_client.js:242:33\n    at D:\\Restaurant AI Review\\backend\\node_modules\\google-gax\\build\\src\\normalCalls\\timeout.js:44:16\n    at repeat (D:\\Restaurant AI Review\\backend\\node_modules\\google-gax\\build\\src\\normalCalls\\retries.js:82:25)\n    at D:\\Restaurant AI Review\\backend\\node_modules\\google-gax\\build\\src\\normalCalls\\retries.js:125:13\n    at OngoingCallPromise.call (D:\\Restaurant AI Review\\backend\\node_modules\\google-gax\\build\\src\\call.js:67:27)\n    at NormalApiCaller.call (D:\\Restaurant AI Review\\backend\\node_modules\\google-gax\\build\\src\\normalCalls\\normalApiCaller.js:34:19)\n    at D:\\Restaurant AI Review\\backend\\node_modules\\google-gax\\build\\src\\createApiCall.js:112:30\n    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)\nCaused by: Error\n    at _firestore._traceUtil.startActiveSpan (D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\write-batch.js:438:27)\n    at D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\telemetry\\enabled-trace-util.js:110:30\n    at NoopContextManager.with (D:\\Restaurant AI Review\\backend\\node_modules\\@opentelemetry\\api\\build\\src\\context\\NoopContextManager.js:14:19)\n    at ContextAPI.with (D:\\Restaurant AI Review\\backend\\node_modules\\@opentelemetry\\api\\build\\src\\api\\context.js:51:46)\n    at NoopTracer.startActiveSpan (D:\\Restaurant AI Review\\backend\\node_modules\\@opentelemetry\\api\\build\\src\\trace\\NoopTracer.js:54:31)\n    at ProxyTracer.startActiveSpan (D:\\Restaurant AI Review\\backend\\node_modules\\@opentelemetry\\api\\build\\src\\trace\\ProxyTracer.js:27:24)\n    at EnabledTraceUtil.startActiveSpan (D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\telemetry\\enabled-trace-util.js:102:28)\n    at WriteBatch.commit (D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\write-batch.js:436:43)\n    at D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\reference\\document-reference.js:392:18\n    at D:\\Restaurant AI Review\\backend\\node_modules\\@google-cloud\\firestore\\build\\src\\telemetry\\enabled-trace-util.js:110:30"}
+2026-05-13T14:05:47.126Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:14:27.090Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:14:27.097Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:14:27.099Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:14:36.639Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:14:36.645Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:14:36.646Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:14:54.965Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:14:54.974Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:14:54.978Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:15:04.808Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:15:04.814Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:15:04.816Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:15:12.533Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:15:12.540Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:15:12.542Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:18:28.035Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:18:28.062Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:18:28.083Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:19:35.019Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:19:35.030Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:19:35.034Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:20:09.061Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:20:09.073Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:20:09.076Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:20:41.252Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:20:41.264Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:20:41.267Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:21:29.299Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:21:29.310Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:21:29.314Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:21:47.698Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:21:51.666Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:24:23.574Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:24:23.586Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:24:23.589Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:24:27.060Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:24:31.188Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:25:07.364Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:25:07.377Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:25:07.382Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:25:12.366Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:25:31.279Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:28:14.465Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:28:14.477Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:28:14.481Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:28:18.738Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:28:22.484Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:28:40.209Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:28:40.220Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:28:40.223Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:28:45.240Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:28:50.078Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"google.mybusinessreviews is not a function"}
+2026-05-13T14:29:10.067Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:29:10.078Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:29:10.081Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:29:16.009Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:29:22.374Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:29:22.390Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:29:22.394Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:29:37.315Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:29:39.259Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"Invalid WhatsApp number: undefined"}
+2026-05-13T14:30:55.891Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","error":"Invalid WhatsApp number: 9384926154"}
+2026-05-13T14:31:19.296Z [INFO]: [WhatsApp] Alert sent to manager {"to":"+919384926154","outletName":"Hari Krishnan","rating":2,"provider":"twilio"}
+2026-05-13T14:31:19.685Z [INFO]: [ReviewService] Negative review escalated {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","rating":2}
+2026-05-13T14:33:14.098Z [INFO]: [WhatsApp] Alert sent to manager {"to":"+919384926154","outletName":"Hari Krishnan","rating":2,"provider":"twilio"}
+2026-05-13T14:33:14.527Z [INFO]: [ReviewService] Negative review escalated {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test123","rating":2}
+2026-05-13T14:50:28.270Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-13T14:54:12.607Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T14:54:12.620Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T14:54:12.622Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T14:54:45.504Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T14:56:25.502Z [ERROR]: [GoogleSync] Failed to sync business data {"error":"Quota exceeded for quota metric 'Requests' and limit 'Requests per minute' of service 'mybusinessaccountmanagement.googleapis.com' for consumer 'project_number:111717206874'."}
+2026-05-13T15:30:00.657Z [INFO]: [ReviewAutomationJob] Starting run {}
+2026-05-13T15:30:01.176Z [INFO]: [ReviewAutomationJob] Processing 1 active outlet(s) {}
+2026-05-13T15:30:01.178Z [INFO]: [ReviewService] Processing outlet {"outletId":"fUJCqqTZj6WHS8QZahh4","name":"Hari Krishnan"}
+2026-05-13T15:30:01.181Z [ERROR]: [ReviewService] Failed to fetch reviews from Google {"outletId":"fUJCqqTZj6WHS8QZahh4","error":"google.mybusinessreviews is not a function"}
+2026-05-13T15:30:01.318Z [INFO]: [ReviewAutomationJob] Run complete {"outlets":1,"totalFetched":0,"totalNew":0,"totalProcessed":0,"errors":0,"durationMs":660}
+2026-05-13T15:49:49.984Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-13T15:49:57.017Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T15:49:57.028Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T15:49:57.031Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T15:50:04.383Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T15:54:06.776Z [ERROR]: [GoogleSync] Failed to sync business data {"error":"Quota exceeded for quota metric 'Requests' and limit 'Requests per minute' of service 'mybusinessaccountmanagement.googleapis.com' for consumer 'project_number:111717206874'."}
+2026-05-13T17:04:54.364Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-13T20:34:19.214Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:34:19.235Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:34:19.244Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:37:06.528Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T20:37:08.320Z [ERROR]: [OutletRoute] Failed to fetch reviews {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAIaDAoIX19uYW1lX18QAg"}
+2026-05-13T20:37:08.369Z [ERROR]: [OutletRoute] Failed to fetch analytics {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAEaDAoIX19uYW1lX18QAQ"}
+2026-05-13T20:37:09.536Z [ERROR]: [OutletRoute] Failed to fetch reviews {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAIaDAoIX19uYW1lX18QAg"}
+2026-05-13T20:37:09.626Z [ERROR]: [OutletRoute] Failed to fetch analytics {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAEaDAoIX19uYW1lX18QAQ"}
+2026-05-13T20:37:41.184Z [ERROR]: [OutletRoute] Failed to fetch analytics {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAEaDAoIX19uYW1lX18QAQ"}
+2026-05-13T20:37:41.192Z [ERROR]: [OutletRoute] Failed to fetch reviews {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAIaDAoIX19uYW1lX18QAg"}
+2026-05-13T20:37:42.344Z [ERROR]: [OutletRoute] Failed to fetch analytics {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAEaDAoIX19uYW1lX18QAQ"}
+2026-05-13T20:37:42.473Z [ERROR]: [OutletRoute] Failed to fetch reviews {"error":"9 FAILED_PRECONDITION: The query requires an index. You can create it here: https://console.firebase.google.com/v1/r/project/gmb-onerepute/firestore/indexes?create_composite=Ck1wcm9qZWN0cy9nbWItb25lcmVwdXRlL2RhdGFiYXNlcy8oZGVmYXVsdCkvY29sbGVjdGlvbkdyb3Vwcy9yZXZpZXdzL2luZGV4ZXMvXxABGgwKCG91dGxldElkEAEaDQoJY3JlYXRlZEF0EAIaDAoIX19uYW1lX18QAg"}
+2026-05-13T20:38:17.140Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:38:17.153Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:38:17.157Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:40:44.856Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:40:44.867Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:40:44.872Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:42:34.938Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:42:34.946Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:42:34.949Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:42:56.163Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:42:56.176Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:42:56.179Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:43:12.387Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:43:12.400Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:43:12.403Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:43:58.283Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:43:58.298Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:43:58.302Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:48:07.708Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T20:49:35.711Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:49:35.724Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:49:35.728Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:53:12.299Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-13T20:53:12.326Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-13T20:53:12.329Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-13T20:58:02.854Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-13T22:15:35.092Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-14T13:07:57.120Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:07:57.144Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:07:57.146Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:08:09.859Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-14T13:17:03.862Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:17:03.871Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:17:03.874Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:21:44.448Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-14T13:35:44.097Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-14T13:37:11.106Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:37:11.115Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:37:11.117Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:39:03.703Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:39:03.715Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:39:03.718Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:39:49.343Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:39:49.352Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:39:49.355Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:40:31.576Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:40:31.585Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:40:31.588Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:40:33.358Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-14T13:40:44.699Z [ERROR]: [TestRoute] Execution failed {"error":"isPositive is not defined"}
+2026-05-14T13:41:03.551Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:41:03.564Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:41:03.567Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:41:03.964Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-14T13:41:04.977Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":5}
+2026-05-14T13:41:07.838Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766064977","error":"google.mybusinessreviews is not a function"}
+2026-05-14T13:41:07.939Z [ERROR]: [TestRoute] Execution failed {"error":"isPositive is not defined"}
+2026-05-14T13:42:19.906Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:42:19.917Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:42:19.920Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:42:31.338Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:42:31.347Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:42:31.350Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:42:33.439Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-14T13:42:34.501Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":3}
+2026-05-14T13:42:38.416Z [INFO]: [WhatsApp] Alert sent to manager {"to":"+919384926154","outletName":"Hari Krishnan","rating":3,"provider":"twilio"}
+2026-05-14T13:42:38.721Z [INFO]: [ReviewService] Review escalated {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766154500","rating":3}
+2026-05-14T13:42:38.722Z [ERROR]: [TestRoute] Execution failed {"error":"isPositive is not defined"}
+2026-05-14T13:42:59.336Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-14T13:47:11.751Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T13:47:11.760Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T13:47:11.763Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T13:48:08.919Z [INFO]: [Firebase] Admin SDK initialized successfully {}
+2026-05-14T13:48:09.986Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":3,"threshold":3,"isPositive":false}
+2026-05-14T13:48:11.200Z [INFO]: [WhatsApp] Alert sent to manager {"to":"+919384926154","outletName":"Hari Krishnan","rating":3,"provider":"twilio"}
+2026-05-14T13:48:11.437Z [INFO]: [ReviewService] Review escalated {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766489985","rating":3}
+2026-05-14T13:48:44.129Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":1,"threshold":3,"isPositive":false}
+2026-05-14T13:48:44.817Z [INFO]: [WhatsApp] Alert sent to manager {"to":"+919384926154","outletName":"Hari Krishnan","rating":1,"provider":"twilio"}
+2026-05-14T13:48:44.982Z [INFO]: [ReviewService] Review escalated {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766524129","rating":1}
+2026-05-14T13:50:08.796Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":4,"threshold":3,"isPositive":true}
+2026-05-14T13:50:10.637Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766608796","error":"google.mybusinessreviews is not a function"}
+2026-05-14T13:53:15.329Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":4,"threshold":2,"isPositive":true}
+2026-05-14T13:53:16.761Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766795329","error":"google.mybusinessreviews is not a function"}
+2026-05-14T13:53:21.911Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":3,"threshold":2,"isPositive":true}
+2026-05-14T13:53:23.191Z [ERROR]: [ReviewService] Failed to process review safely {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766801911","error":"google.mybusinessreviews is not a function"}
+2026-05-14T13:53:32.865Z [INFO]: [TestRoute] Starting test run {"outletId":"fUJCqqTZj6WHS8QZahh4","rating":2,"threshold":2,"isPositive":false}
+2026-05-14T13:53:33.519Z [INFO]: [WhatsApp] Alert sent to manager {"to":"+919384926154","outletName":"Hari Krishnan","rating":2,"provider":"twilio"}
+2026-05-14T13:53:33.669Z [INFO]: [ReviewService] Review escalated {"outletId":"fUJCqqTZj6WHS8QZahh4","reviewId":"test-1778766812865","rating":2}
+2026-05-14T19:24:41.933Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-14T19:27:55.607Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T19:27:55.614Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T19:27:55.616Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-14T20:17:08.272Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-14T20:17:08.283Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-14T20:17:08.286Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-15T16:05:49.757Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-15T16:05:49.767Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-15T16:05:49.770Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-15T16:13:58.491Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-15T16:13:58.501Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-15T16:13:58.505Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-15T16:35:26.322Z [INFO]: [Server] Received SIGINT — graceful shutdown initiated {}
+2026-05-17T17:40:37.341Z [INFO]: [ReviewAutomationJob] Scheduling with pattern: "0 10,15,21 * * *" {}
+2026-05-17T17:40:37.351Z [INFO]: [ReviewAutomationJob] Cron started {}
+2026-05-17T17:40:37.354Z [INFO]: [Server] HTTP server running on port 3000 {"environment":"production"}
+2026-05-17T17:40:37.914Z [INFO]: [Firebase] Admin SDK initialized successfully {}

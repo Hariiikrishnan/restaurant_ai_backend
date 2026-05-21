@@ -28,50 +28,38 @@ const openai = new OpenAI({
  * @param {string} params.outletName
  * @param {number} params.rating
  * @param {string} params.reviewText
- * @param {'positive'|'negative'} params.type
+ * @param {'positive'|'neutral'|'negative'} params.type
+ * @param {string} [params.tone]
+ * @param {number} [params.maxLength]
+ * @param {boolean} [params.includeEmoji]
  * @returns {string}
  */
-function buildPrompt({ outletName, rating, reviewText, type }) {
+function buildPrompt({ outletName, customerName, rating, reviewText, type, tone, maxLength, includeEmoji }) {
   const stars = '⭐'.repeat(rating);
+  const selectedTone = tone || 'friendly and professional';
+  const limit = maxLength || 200;
+  const emojiRule = includeEmoji ? 'You MAY use 1-2 tasteful emojis if they fit the mood.' : 'Do NOT use any emojis.';
 
-  if (type === 'positive') {
-    return `You are the friendly and professional social media manager for "${outletName}".
+  return `You are the ${selectedTone} social media manager for "${outletName}".
 
-A customer left this ${stars} review:
-"${reviewText || '(No comment — just a star rating)'}"
+  Customer name: "${customerName || 'Customer'}"
 
-Write a SHORT, warm, human-like public reply (10–20 words, max 2 sentences).
+  A customer left this ${stars} review:
+  "${reviewText || '(No comment — just a star rating)'}"
 
-Rules:
-- Sound genuinely grateful, not corporate or robotic
-- Reference something specific from the review if possible, otherwise reference the outlet name or experience
-- Do NOT start with "Thank you for your review" (too generic)
-- Do NOT use exclamation points more than once
-- Do NOT mention the star rating explicitly
-- Vary your opening — no two replies should start the same way
-
-Reply ONLY with the response text. No quotes, no labels, no explanations.`;
-  }
-
-  // Negative review — AI suggests a de-escalation response for the manager to review
-  return `You are the customer relations advisor for "${outletName}".
-
-A customer left this ${stars} review:
-"${reviewText || '(No comment — just a low star rating)'}"
-
-Write a SHORT, empathetic suggested reply (20–35 words) that a manager could post.
-
-Rules:
-- Acknowledge the issue without being defensive
-- Apologize sincerely but briefly
-- Invite the customer to reach out directly (no fake promises)
-- Sound human and humble, not PR-scripted
-- Do NOT offer specific compensation or discounts
-
-Reply ONLY with the suggested response text. No quotes, no labels.`;
+  Write a SHORT, human-like public reply.
+  
+  STRICT RULES:
+  - Max length: ${limit} characters.
+  - Tone: ${selectedTone}.
+  - ${emojiRule}
+  - ALWAYS include the customer's name naturally in the reply.
+  - Sound like a real person, not a bot.
+  - Reference something specific from the review if possible.
+  - Avoid corporate or marketing jargon.
+  - Do NOT start with "Thank you for your review".
+  - Reply ONLY with the response text. No quotes, no labels.`;
 }
-
-// ─── Main Function ────────────────────────────────────────────────────────────
 
 /**
  * Generate an AI reply for a review.
@@ -80,13 +68,27 @@ Reply ONLY with the suggested response text. No quotes, no labels.`;
  * @param {string} params.outletName
  * @param {number} params.rating
  * @param {string} params.reviewText
- * @param {'positive'|'negative'} params.type
+ * @param {'positive'|'neutral'|'negative'} params.type
+ * @param {string} [params.tone]
+ * @param {number} [params.maxLength]
+ * @param {boolean} [params.includeEmoji]
  * @returns {Promise<string>} - Generated reply text
  */
-async function generateReply({ outletName, rating, reviewText, type }) {
+async function generateReply({ outletName, customerName, rating, reviewText, type, tone, maxLength, includeEmoji }) {
   const safeOutletName = sanitizeString(outletName, 100);
   const safeReviewText = sanitizeString(reviewText, 2000);
-  const prompt = buildPrompt({ outletName: safeOutletName, rating, reviewText: safeReviewText, type });
+  const safeCustomerName = sanitizeString(customerName, 80);
+  
+  const prompt = buildPrompt({ 
+    outletName: safeOutletName, 
+    customerName: safeCustomerName, 
+    rating, 
+    reviewText: safeReviewText, 
+    type,
+    tone,
+    maxLength,
+    includeEmoji
+  });
 
   const reply = await withRetry(
     async () => {
@@ -107,7 +109,7 @@ async function generateReply({ outletName, rating, reviewText, type }) {
         ],
       });
 
-      console.log(JSON.stringify(response, null, 2));
+      console.log(response?.choices?.[0]?.message?.content?.trim() + "\n\n");
 
       const text = response?.choices?.[0]?.message?.content?.trim();
 

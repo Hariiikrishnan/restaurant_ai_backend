@@ -10,7 +10,7 @@ const { getDb, admin } = require('../config/firebase');
 const logger = require('../utils/logger');
 
 const REVIEWS = 'reviews';
-const LOGS = 'logs';
+const ACTIVITY_LOGS = 'activityLogs';
 
 // ─── Review Status Constants ──────────────────────────────────────────────────
 const STATUS = {
@@ -133,7 +133,7 @@ async function getPendingReviews(outletId) {
 async function writeLog(entry) {
   const db = getDb();
   try {
-    await db.collection(LOGS).add({
+    await db.collection(ACTIVITY_LOGS).add({
       eventType: entry.eventType,
       status: entry.status,
       payload: entry.payload || {},

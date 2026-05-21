@@ -37,8 +37,11 @@ module.exports = {
   google: {
     clientId: process.env.GOOGLE_CLIENT_ID,
     clientSecret: process.env.GOOGLE_CLIENT_SECRET,
-    redirectUri: process.env.GOOGLE_REDIRECT_URI || 'http://localhost:3000/auth/google/callback',
+    redirectUri: process.env.GOOGLE_REDIRECT_URI || 'http://localhost:3000/api/auth/google/callback',
   },
+
+  // Frontend
+  frontendBaseUrl: process.env.FRONTEND_BASE_URL || 'http://localhost:5173',
 
   // OpenAI
   openai: {
@@ -74,7 +77,7 @@ module.exports = {
 
   // Cron
   cron: {
-    schedule: process.env.CRON_SCHEDULE || '*/5 * * * *',
+    schedule: process.env.CRON_SCHEDULE || '0 10,15,21 * * *',
     batchSize: parseInt(process.env.REVIEW_BATCH_SIZE, 10) || 30,
     lockTtlMs: parseInt(process.env.CRON_LOCK_TTL_MS, 10) || 240000,
   },
